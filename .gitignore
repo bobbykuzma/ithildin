@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.llm_cache/
+.claude_cache/
+*.egg-info/
+dist/
+build/
+.env
+*.log
